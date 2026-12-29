@@ -1,16 +1,16 @@
 Package: dhcpy6d
-Version: 1.6.0-1
+Version: 1.6.1-1
 Architecture: all
 Maintainer: Axel Beckert <abe@debian.org>
 Installed-Size: 467
 Pre-Depends: dpkg (>= 1.19.7)
 Depends: adduser, lsb-base, python3-distro, python3-dnspython, python3:any (>= 3.7~), ucf
 Suggests: python3-mysqldb, python3-psycopg2
-Filename: ./dhcpy6d_1.6.0-1_all.deb
-Size: 81820
-MD5sum: af95c802b3e8f6ca370dc225f955d55c
-SHA1: d1c00452bdf1bf9e5b343a246afb53d495a48aaa
-SHA256: 06f918b710b53aca047234a476748ed339d8110a68a1c8eb9ca33a3d9c9c4a52
+Filename: ./dhcpy6d_1.6.1-1_all.deb
+Size: 81840
+MD5sum: 30036284fe8cf57618700a4b954097c9
+SHA1: 75c52a442e09c7c955452b0821245886b6e8dd4c
+SHA256: 0a35f96eae9c9b9b49e9ebc4badbd1dadd4a38bcba63f37a232fe06a608e396e
 Section: net
 Priority: optional
 Homepage: https://dhcpy6d.de
